@@ -1,0 +1,19 @@
+# edtech-session-rotation-java
+
+> A Java session rotation and revocation decision record for course delivery.
+
+## What this repository proves
+
+User outcome: Shows a focused refresh and revocation workflow with a learner deadline report.
+Use case: learner session control
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `auth.session.refresh`
+
+Infrai capabilities used: auth.session.refresh, auth.session.revoke
+Runnable entry points: see README.md
+Verification sources: `src/test/java/com/example/edtech/SessionRefreshDecisionTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
